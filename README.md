@@ -29,7 +29,7 @@ cd lidcordion
 ./run.sh
 ```
 
-it builds in release mode and opens fullscreen.
+it builds in release mode and opens fullscreen. if it says it can't find the sensor, press `return` to look again. some macs just don't have one.
 
 ## play it
 
@@ -46,16 +46,27 @@ hold the laptop sideways like an accordion. one hand pumps the lid, the other pl
 
 **try this:** tap `V` for a C chord, then play `H H J K K J H G F F G H H G G` while you pump the lid. that's ode to joy.
 
+**tip:** keep the lid above about 45°. close it much further and the screen can go to sleep mid-song.
+
+**more layouts** (press `tab` to cycle)
+
+| layout | what it's for |
+|---|---|
+| solo | one hand pumps, the other plays melody and chords. the default |
+| duet | a friend pumps and you play with both hands. left side is a real accordion bass grid: `Z X C V` counterbass, `A S D F G` bass notes, `W E R T Y` major chords, `3 4 5 6 7` minor chords. right side is button-accordion treble |
+| buttons | solo, but the notes are rows of buttons like a button accordion |
+| c minor | solo keys with chords for minor tunes: `V` Cm, `C` Fm, `B` G, `N` Dm, `M` D♯, `,` A♯. added by [@guoriyue](https://github.com/guoriyue) |
+
 **other keys**
 
 | key | does |
 |---|---|
-| `tab` | switch layout: solo, duet (a friend pumps), buttons, c minor (solo keys with Cm, Fm, G, Dm, D♯, A♯ chords) |
+| `tab` | switch layout |
 | `↑` `↓` | octave up / down |
 | `\` | change register (the accordion's tone switches) |
 | `space` | let go of the held chord |
 | `` ` `` | show the raw lid angle |
-| `F1` | film mode: big lid angle and air readout for recording demos |
+| `F1` | film mode: big lid angle and air readout for recording demos (on most macs it's `fn` + `F1`) |
 | `return` | look for the sensor again |
 | `esc` | leave fullscreen |
 
@@ -64,6 +75,8 @@ hold the laptop sideways like an accordion. one hand pumps the lid, the other pl
 the lid sensor can do a lot more than music. `LidSensor.swift` is about 40 lines and gives you the lid angle in degrees, so fork it and make your own thing. if you build something, send it to me.
 
 ## credits
+
+reading the lid sensor comes from [LidAngleSensor](https://github.com/samhenrigold/LidAngleSensor) by sam henri gold, who figured out how to read it.
 
 accordion samples: hohner button accordion recorded by jeff stauffer, sound bank by michael02022 with piotr barz for the [freepats](https://github.com/freepats/button-accordion-HN) project, cc0 / public domain.
 
