@@ -419,6 +419,7 @@ enum Shot {
         case "loud": m.pose(layout: 0, angle: 80, air: 1.3, down: ["J", "L", "T"], chord: "C")
         case "duet": m.pose(layout: 1, angle: 100, air: 0.6, down: ["K", "L"], chord: "E")
         case "buttons": m.pose(layout: 2, angle: 100, air: 0.6, down: ["Y", "U"], chord: "V")
+        case "cminor": m.pose(layout: 3, angle: 100, air: 0.6, down: ["K"], chord: "V")
         case "idle": m.pose(layout: 0, angle: 110, air: 0, down: [], chord: nil)
         case "film1": m.pose(layout: 0, angle: 104, air: 0, down: ["J"], chord: nil); m.poseFilm(0)
         case "film2": m.pose(layout: 0, angle: 128, air: 0.6, down: ["J"], chord: nil); m.poseFilm(1)

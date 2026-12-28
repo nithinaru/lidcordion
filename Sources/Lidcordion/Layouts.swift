@@ -44,7 +44,7 @@ enum Controls {   // never note keys, in any layout
 }
 
 enum Layouts {
-    static let all = [solo, duet, buttons]
+    static let all = [solo, duet, buttons, cMinor]
 
     private static let codes: [Character: Int] = [
         "1": 18, "2": 19, "3": 20, "4": 21, "5": 23, "6": 22, "7": 26, "8": 28, "9": 25, "0": 29, "-": 27, "=": 24,
@@ -88,6 +88,12 @@ enum Layouts {
         note("K", 67, "r", 0, 4), note("L", 69, "r", 0, 5), note(";", 71, "p", 0, 6), note("'", 72, "p", 0, 7),
         note("T", 61, "i", 1, 0), note("Y", 63, "i", 1, 1), note("I", 66, "m", 1, 3), note("O", 68, "r", 1, 4), note("P", 70, "p", 1, 5),
     ], chords: thumbChords)
+
+    // solo keys with chords for C minor tunes. shift + B = G7
+    static let cMinor = LayoutPreset(name: "C MINOR", piano: true, latch: true, notes: solo.notes, chords: [
+        chord("C", 5, minor: true, "t", 0, 0), chord("V", 0, minor: true, "t", 0, 1), chord("B", 7, "t", 0, 2),
+        chord("N", 2, minor: true, "t", 1, 0), chord("M", 3, "t", 1, 1), chord(",", 10, "t", 1, 2),
+    ])
 
     // a friend pumps. left hand is stradella: every root is one slant, like Z S E 4 for C
     static let duet = LayoutPreset(name: "DUET", piano: false, latch: false,

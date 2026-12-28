@@ -50,7 +50,7 @@ hold the laptop sideways like an accordion. one hand pumps the lid, the other pl
 
 | key | does |
 |---|---|
-| `tab` | switch layout: solo, duet (a friend pumps), buttons |
+| `tab` | switch layout: solo, duet (a friend pumps), buttons, c minor (solo keys with Cm, Fm, G, Dm, D♯, A♯ chords) |
 | `↑` `↓` | octave up / down |
 | `\` | change register (the accordion's tone switches) |
 | `space` | let go of the held chord |
